@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+httpx
+
+langchain_text_splitters
+langchain_postgres
+langchain_ollama
+tiktoken
